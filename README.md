@@ -1,6 +1,5 @@
 <div align="center">
 <h1>♥️ Meus sites favoritos ♥️</h1> <hr>
- <style>
  
 Site contendo uma lista dos meus sites favoritos, com imagens clicáveis. <br><br>
 
