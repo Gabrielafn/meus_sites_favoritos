@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<!-- Agenda 12 - Desenvolvimento de Sistemas I
+ Site contendo meus sites favoritos
+ Gabriela Neves-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Meus sites favoritos</title>
+
+    <!-- Como já estudei um pouco de CSS, optei por utilizar a tag style para fazer algumas alterações estéticas na minha página como colocar os blocos na horizontal, centralizar e alterar a cor do fundo e da fonte. Utilizei uma ferramente de IA apenas para ajudar na organização -->
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+        .geral {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .item {
+            text-align: center;
+        }
+
+        .item img {
+            transition: transform 0.3s;
+            border: 2px solid rgba(255, 255, 255, 0.317);
+            border-radius: 30px;
+        }
+
+        .item img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Título da página em h1 com linha abaixo -->
+    <h1>Meus sites favoritos: Gabriela Neves</h1>
+    <hr>
+
+    <!-- Classe "geral" para aplicar as alterações no layout geral -->
+    <div class="geral">
+
+        <!-- A classe "item" define cada bloco com o título e a imagem clicável e aplica as alterações-->
+        <div class="item">
+            <h1>Youtube</h1><!-- Nome do site-->
+            <a href="https://www.youtube.com/" target="_blank"><!--link do site que abre em nova guia-->
+                <img src="Imagens/youtube.png"
+                    width="225"><!-- imagem do site, como está dentro da tag a, funciona como link clicável -->
+            </a>
+        </div>
+
+        <div class="item">
+            <h1>Netflix</h1>
+            <a href="https://www.netflix.com/browse" target="_blank">
+                <img src="Imagens/netflix.png" width="250">
+            </a>
+        </div>
+
+        <div class="item">
+            <h1>Instagram</h1>
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="Imagens/instagram.png" width="150">
+            </a>
+        </div>
+
+        <div class="item">
+            <h1>Chat GPT</h1>
+            <a href="https://chatgpt.com/" target="_blank">
+                <img src="Imagens/chatgpt.png" width="150">
+            </a>
+        </div>
+
+        <div class="item">
+            <h1>I Love PDF</h1>
+            <a href="https://www.ilovepdf.com/" target="_blank">
+                <img src="Imagens/ilovepdf.jpg" width="150">
+            </a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
